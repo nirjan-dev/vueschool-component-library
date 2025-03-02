@@ -6,19 +6,38 @@
 
 <script setup lang="ts">
 import { computed } from "vue";
+import {
+  colorsBrand,
+  colorState,
+  type ColorsBrand,
+  type ColorState,
+} from "../../globals/colors";
 
-const props = defineProps<{
-  color?: "primary" | "secondary" | "accent";
-  disabled?: boolean;
-}>();
+const props = withDefaults(
+  defineProps<{
+    color?: ColorState | ColorsBrand | "ghost" | "link";
+    disabled?: boolean;
+  }>(),
+  {
+    color: "neutral",
+  }
+);
 
 const colorClass = computed(() => {
-  return {
+  const colorsMap: Record<typeof props.color, `btn-${typeof props.color}`> = {
+    accent: "btn-accent",
+    error: "btn-error",
+    info: "btn-info",
+    neutral: "btn-neutral",
     primary: "btn-primary",
     secondary: "btn-secondary",
-    accent: "btn-accent",
-    neutral: "btn-neutral",
-  }[props.color ?? "neutral"];
+    success: "btn-success",
+    warning: "btn-warning",
+    ghost: "btn-ghost",
+    link: "btn-link",
+  };
+
+  return colorsMap[props.color];
 });
 </script>
 

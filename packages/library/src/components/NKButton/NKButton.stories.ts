@@ -16,28 +16,68 @@ const meta = {
 export default meta;
 
 type Story = StoryObj<typeof meta>;
-export const Default: Story = {};
+export const Neutral: Story = {
+  args: {
+    color: "neutral",
+  },
+};
 
 export const Primary: Story = {
   args: {
-    color: "primary"
-  }
+    color: "primary",
+  },
 };
 
 export const Secondary: Story = {
   args: {
-    color: "secondary"
-  }
+    color: "secondary",
+  },
 };
 
 export const Accent: Story = {
   args: {
-    color: "accent"
-  }
+    color: "accent",
+  },
 };
 
 export const Disabled: Story = {
   args: {
-    disabled: true
+    disabled: true,
+  },
+};
+
+export const Error: Story = {
+  args: {
+    color: "error",
+  },
+};
+
+export const Warning: Story = {
+  args: {
+    color: "warning"
+  }
+};
+
+export const Info: Story = {
+  args: {
+    color: "info"
+  }
+};
+
+export const Success: Story = {
+  args: {
+    color: "success"
+  }
+};
+
+export const Ghost: Story = {
+  args: {
+    color: "ghost"
+  }
+};
+
+export const Link: Story = {
+  args: {
+    color: "link"
   }
 };
