@@ -81,3 +81,38 @@ export const Link: Story = {
     color: "link"
   }
 };
+
+export const ExtraSmall: Story = {
+  args: {
+    color: "neutral",
+    size: "xs"
+  }
+};
+
+export const Small: Story = {
+  args: {
+    color: "neutral",
+    size: "sm"
+  }
+};
+
+export const Large: Story = {
+  args: {
+    color: "neutral",
+    size: "lg"
+  }
+};
+
+export const ExtraLarge: Story = {
+  args: {
+    color: "neutral",
+    size: "xl"
+  }
+};
+
+export const Loading: Story = {
+  args: {
+    color: "neutral",
+    isLoading: true
+  }
+};
